@@ -1,16 +1,20 @@
-## Hi there 👋
+# About me
 
-<!--
-**jjjjkidding-arch/jjjjkidding-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent ML developer focused on world models, reinforcement learning and embodied AI.
 
-Here are some ideas to get you started:
+## Current projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **DreamerV3:** Small-scale implementation from scratch in PyTorch.
+- **Compositional neural architectures:** Exploring modularity, sparsity and systematic generalization.
+- **Multimodal learning:** Experiments in visual grounding and spatial reasoning.
+- **Robotics simulation:** Model predictive control and autonomous systems.
+
+## Research interests
+
+- World models and latent dynamics
+- Model-based reinforcement learning
+- Robot learning and planning
+- Representation learning
+- Compositional generalization
+
+Open to technical discussions, research collaboration and open-source contributions.
